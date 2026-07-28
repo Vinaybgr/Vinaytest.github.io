@@ -1,0 +1,183 @@
+/* Reset Default Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #0b0f17; /* Dark background matching screenshot */
+  color: #f3f4f6;
+  font-family: 'Inter', sans-serif;
+  padding-bottom: 3rem;
+}
+
+/* Hero Section Styles */
+.hero {
+  background: linear-gradient(180deg, #1e1b4b 0%, #0b0f17 100%);
+  text-align: center;
+  padding: 2.5rem 1rem 1.5rem 1rem;
+  border-bottom: 2px solid #22c55e;
+}
+
+.pill-badge {
+  display: inline-block;
+  background-color: #15803d;
+  color: #86efac;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.title {
+  font-family: 'Teko', sans-serif;
+  font-size: 3rem;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #f97316, #ffffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.subtitle {
+  color: #9ca3af;
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+}
+
+/* Container & Layout */
+.container {
+  max-width: 480px;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+}
+
+h2 {
+  font-family: 'Teko', sans-serif;
+  font-size: 1.75rem;
+  letter-spacing: 1px;
+  margin-bottom: 0.25rem;
+}
+
+.desc {
+  color: #9ca3af;
+  font-size: 0.8rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.4;
+}
+
+/* Card Components */
+.card {
+  background-color: #121824;
+  border: 1px solid #1f293d;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.card-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #9ca3af;
+  letter-spacing: 0.5px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.blue-dot { background-color: #3b82f6; }
+.orange-dot { background-color: #f97316; }
+
+/* Input Elements */
+.form-group {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #6b7280;
+  margin-bottom: 0.35rem;
+  letter-spacing: 0.5px;
+}
+
+input, select {
+  width: 100%;
+  background-color: #1a2233;
+  border: 1px solid #2a364f;
+  color: #ffffff;
+  padding: 0.65rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  outline: none;
+}
+
+input:focus, select:focus {
+  border-color: #3b82f6;
+}
+
+.time-row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.time-input {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: 100%;
+}
+
+.unit-label {
+  position: absolute;
+  right: 10px;
+  font-size: 0.7rem;
+  color: #6b7280;
+  font-weight: 700;
+}
+
+/* Buttons */
+.btn-secondary {
+  width: 100%;
+  background: transparent;
+  border: 1px dashed #2a364f;
+  color: #3b82f6;
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding: 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+.btn-primary {
+  width: 100%;
+  background-color: #16a34a;
+  color: white;
+  border: none;
+  font-family: 'Teko', sans-serif;
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+  padding: 0.65rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #15803d;
+}
