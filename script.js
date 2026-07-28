@@ -1,5 +1,5 @@
 // PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL HERE
-const APPS_SCRIPT_URL = "PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE";
+const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyt1TdlRz38uy41JoMPtaL2Hm4iTUXOOBZqZW8ld_IyFFX1812DeVxzR15Mf4pmvzHb/exec";
 
 let activityCount = 0;
 const maxActivities = 3;
