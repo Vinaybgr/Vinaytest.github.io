@@ -3,35 +3,69 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Google Form</title>
-  <style>
-    body {
-      margin: 0;
-      padding: 0;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-      background-color: #f4f4f9;
-      font-family: sans-serif;
-    }
-    .form-container {
-      width: 100%;
-      max-width: 640px;
-      padding: 10px;
-    }
-    iframe {
-      width: 100%;
-      border: none;
-    }
-  </style>
+  <title>SRC 100 Day Challenge - Log Activity</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Teko:wght@700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <div class="form-container">
-    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfZF9yQt7vSrVAOKQC-Rj9K5Qyw1N7BnZW6dnXPt9BLtBIhPw/viewform?embedded=true" width="640" height="421" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
-    <iframe src="https://docs.google.com/forms/d/10ALlfJ-yt1Fzi-1IQkNzA7drkI9u46QfvsgsA2HXYac/edit" height="800" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
-  </div>
+  <!-- Hero Header Banner -->
+  <header class="hero">
+    <div class="pill-badge">💪 LOG TODAY'S ACTIVITY</div>
+    <h1 class="title">SRC • 100 DAY CHALLENGE</h1>
+    <p class="subtitle">Every activity counts. Log it, earn your points, climb the leaderboard.</p>
+  </header>
 
+  <main class="container">
+    <h2>LOG YOUR ACTIVITIES</h2>
+    <p class="desc">Fill in what you did today. You can log up to 3 activities at once. Points are calculated automatically.</p>
+
+    <form id="activityForm">
+      
+      <!-- User Info Card -->
+      <div class="card">
+        <div class="card-header">
+          <span class="dot blue-dot"></span>
+          <span class="card-title">WHO ARE YOU?</span>
+        </div>
+
+        <div class="form-group">
+          <label for="teamSelect">YOUR TEAM</label>
+          <select id="teamSelect" required>
+            <option value="">— all teams —</option>
+            <option value="Trailblazers">Trailblazers</option>
+            <option value="Pacesetters">Pacesetters</option>
+            <option value="Stride Force">Stride Force</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="nameSelect">YOUR NAME *</label>
+          <select id="nameSelect" required>
+            <option value="">— select your name —</option>
+            <option value="Amresh Kumar">Amresh Kumar</option>
+            <option value="Rahul Sharma">Rahul Sharma</option>
+            <option value="Priya Singh">Priya Singh</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="activityDate">ACTIVITY DATE *</label>
+          <input type="date" id="activityDate" required>
+        </div>
+      </div>
+
+      <!-- Container for Dynamic Activity Cards -->
+      <div id="activitiesContainer"></div>
+
+      <!-- Add Activity Button -->
+      <button type="button" id="addActivityBtn" class="btn-secondary">+ ADD ANOTHER ACTIVITY</button>
+
+      <!-- Submit Button -->
+      <button type="submit" id="submitBtn" class="btn-primary">LOG ACTIVITY & EARN POINTS →</button>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
